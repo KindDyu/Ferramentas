@@ -9,6 +9,17 @@
   - [Debloat](#debloat) 
 - **Linux**
   - [Compatibilidade](#compatibilidade)
+- **Ferramentas**
+  - [Ferramentas de Download](#ferramentas-de-download)
+  - [Ferramentas Criativas](#ferramentas-criativas)
+  - [Ferramentas Web](#ferramentas-web)
+- **Mídia**
+  - [Streaming](#streaming)
+  - [Terminal (CLI)](#terminal-cli)
+- **Jogos**
+  - [Promoções e Sorteios](#promoções-e-sorteios)
+  - [Launchers](#launchers)
+  - [Otimização](#otimização)
 - **Guias**
   - [Homelab](#homelab)
 
@@ -50,6 +61,64 @@
 
 - ⭐ [ProtonDB](https://www.protondb.com/) - Plataforma online e banco de dados colaborativo e não oficial que reúne relatórios da comunidade sobre a compatibilidade de jogos com o Proton, a camada de compatibilidade da Valve que permite rodar jogos de Windows no Linux e no Steam Deck.
 - ⭐ [Are We Anti-Cheat Yet?](https://areweanticheatyet.com/) - Lista abrangente e de crowdsourcing que rastreia quais videogames usam software anti-trapaça e sua compatibilidade com GNU/Linux ou Wine/Proton.
+
+<h1 align="center">Ferramentas</h1>
+
+## Ferramentas de Download
+
+- ⭐ [Ghost Downloader](https://github.com/XiaoYouChR/Ghost-Downloader-3) - O único downloader que você precisa.
+- ⭐ [JDownloader](https://jdownloader.org/) - Detecta a maioria dos hospedeiros de arquivos.
+- ⭐ [qBittorrent](https://www.qbittorrent.org/) - O projeto qBittorrent visa fornecer uma alternativa de software de código aberto ao μTorrent.
+- [aria2](https://aria2.github.io/) - Gerenciador de downloads pelo terminal.
+
+## Ferramentas Criativas
+
+- ⭐ [ArtCraft Launcher](https://github.com/storytold/craft-launcher) - Um lugar para instalar, atualizar e abrir todos os aplicativos no Craft App Suite, reconstruído em Rust puro.
+
+## Ferramentas Web
+
+- ⭐ [VERT](https://vert.sh/) - O conversor de arquivos que você vai adorar.
+- ⭐ [cobalt](https://cobalt.tools/) - Um downloader de mídia que não te irrita. é amigável, eficiente e não tem anúncios, rastreadores, paywalls ou outras bobagens.
+- ⭐ [Jellykit](https://jellykit.site/) - 552 ferramentas gratuitas para editar fotos, compactar imagens, mesclar e assinar PDFs, limpar dados, formatar código e converter arquivos. Sem inscrição, sem instalação.
+
+<h1 align="center">Mídia</h1>
+
+## Streaming
+
+> [!TIP]
+> O **Nuvio** utiliza os mesmos addons do **Stremio**.
+
+- ⭐ [Nuvio](https://nuvio.tv/) - Um reprodutor de mídia gratuito e de código aberto para o seu celular, seu computador e a TV que você já tem. Reproduza o conteúdo de mídia que você já possui, e o Nuvio transforma-o em uma biblioteca com capas, avaliações, legendas e o ponto em que você parou salvo em todas as telas.
+- ⭐ [Stremio](https://www.stremio.com/) - O Stremio é um centro de mídia moderno que oferece a liberdade de assistir a tudo o que você quiser.
+- [Stremio Addons](https://stremio-addons.net/) - Catálogo de addons para o Stremio desenvolvido pela comunidade.
+   - ⭐ [FrostStream](https://stremio-addons.net/addons/froststream) 🞄 [Torrentio](https://stremio-addons.net/addons/torrentio) 🞄 [FenixFlix](https://stremio-addons.net/addons/fenixflix)
+
+### Terminal (CLI)
+
+- ⭐ [cliamp](https://www.cliamp.stream/) - Reprodutor de música para terminal inspirado no Winamp.
+- ⭐ [GoAnime](https://github.com/alvarorichard/GoAnime) - Assista anime direto do terminal.
+
+<h1 align="center">Jogos</h1>
+
+## Promoções e Sorteios
+
+- ⭐ [IsThereAnyDeal](https://isthereanydeal.com/) (promoções) · [Giveaways](https://isthereanydeal.com/giveaways/) (jogos grátis) - Site de comparação de preços. Abrangendo mais de 30 lojas em diversas regiões, rastreando pacotes, vouchers e brindes.
+
+## Launchers
+
+- ⭐ [Hydra Launcher](https://github.com/hydralauncher/hydra) - Plataforma de jogos de código aberto criada para ser a única ferramenta de que você precisa.
+   - Existem diversas fontes de download criadas pela comunidade. Todas as fontes conhecidas estão reunidas no [Hydra Library](https://library.hydra.wiki/sources/).
+- ⭐ [Heroic Games Launcher](https://heroicgameslauncher.com/) - Heroic é um launcher gratuito e de código aberto para Epic, GOG e Amazon Prime Gaming para Linux, Windows e macOS. Também disponível no Steam Deck!
+- ⭐ [Faugus Launcher](https://github.com/Faugus/faugus-launcher) - Um aplicativo simples e leve para executar jogos do Windows usando o UMU-Launcher.
+- ⭐ [Lutris](https://lutris.net/) - Plataforma de preservação de videogames que visa manter sua coleção de videogames ativa e funcionando nos próximos anos.
+- ⭐ [RecompLauncher](https://recomplauncher.com/) - Instale e atualize jogos recompilados para PC. Sem conta, sem arquivos de jogos: **traga seu próprio disco**.
+- ⭐ [Prism Launcher](https://prismlauncher.org/) - Um inicializador de Minecraft de código aberto com capacidade de gerenciar diversas instâncias, contas e mods. Focado na liberdade do usuário e na livre redistribuibilidade.
+
+## Otimização
+
+- ⭐ [Lossless Scaling](https://store.steampowered.com/app/993090/Lossless_Scaling/) (R$ 16,99) - Utilitário de jogo completo para geração e dimensionamento de quadros.
+- [MFG SUPER MOTION](https://github.com/NODIX-TECH/MFG-SUPER-MOTION) (Grátis) - Utilitário completo para geração de quadros com IA, upscaling e streaming de consoles.
+- [SCSKiller](https://github.com/BlueHeisenberg/SCSKiller) - O SCSKiller cria os shaders dos seus jogos com antecedência, para que o jogo não pare de compilá-los enquanto você joga.
 
 <h1 align="center">Guias</h1>
 
