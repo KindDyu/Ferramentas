@@ -98,7 +98,8 @@
 > 1. Clique no ícone de carrinho 🛒 (Marketplace) e vá para **Extensões**.
 > 2. Instale a extensão **adblockify** (ou outra de sua preferência). 
 
-- ⭐ [Spotify](https://open.spotify.com/) + [Spicetify](https://spicetify.app/)
+- ⭐ [Spotify](https://open.spotify.com/) - O Spotify é um serviço de música digital que dá acesso a milhões de músicas, podcasts e audiolivros.
+- ⭐ [Spicetify](https://spicetify.app/) - Deixe o Spotify realmente à sua medida. Temas. Extensões. Aplicativos personalizados. O kit de ferramentas definitivo para personalizar o Spotify.
 
 ### Terminal (CLI)
 
