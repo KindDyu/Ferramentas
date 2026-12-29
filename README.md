@@ -86,12 +86,19 @@
 ## Streaming
 
 > [!TIP]
-> O **Nuvio** utiliza os mesmos addons do **Stremio**.
+> O [**Nuvio**](https://nuvio.tv/) utiliza os mesmos addons do [**Stremio**](https://www.stremio.com/).
 
 - ⭐ [Nuvio](https://nuvio.tv/) - Um reprodutor de mídia gratuito e de código aberto para o seu celular, seu computador e a TV que você já tem. Reproduza o conteúdo de mídia que você já possui, e o Nuvio transforma-o em uma biblioteca com capas, avaliações, legendas e o ponto em que você parou salvo em todas as telas.
 - ⭐ [Stremio](https://www.stremio.com/) - O Stremio é um centro de mídia moderno que oferece a liberdade de assistir a tudo o que você quiser.
 - [Stremio Addons](https://stremio-addons.net/) - Catálogo de addons para o Stremio desenvolvido pela comunidade.
    - ⭐ [FrostStream](https://stremio-addons.net/addons/froststream) 🞄 [Torrentio](https://stremio-addons.net/addons/torrentio) 🞄 [FenixFlix](https://stremio-addons.net/addons/fenixflix)
+
+> [!TIP]
+> ### Configuração do Spicetify com adblockify
+> 1. Clique no ícone de carrinho 🛒 (Marketplace) e vá para **Extensões**.
+> 2. Instale a extensão **adblockify** (ou outra de sua preferência). 
+
+- ⭐ [Spotify](https://open.spotify.com/) + [Spicetify](https://spicetify.app/)
 
 ### Terminal (CLI)
 
