@@ -1,13 +1,12 @@
 <blockquote><details open>
 <summary>📋 <b>Ferramentas</b></summary>
 
-
 - **Ferramentas do sistema**
   - [Windows Debloat](#windows-debloat)
   - [Windows ISOs](#windows-isos)
   - [Terminal (CLI)](#terminal-cli)
 - **Jogos**
-  - [Promoções e Sorteios](#)
+  - [Promoções e Sorteios](##promoções-e-sorteios)
   - [Launcher](#launcher)
 - **Linux**
   - [Compatibilidade](#compatibilidade)
@@ -15,13 +14,12 @@
   - [Streaming](#streaming)
   - [Gerenciadores de Downloads](#gerenciadores-de-downloads)
   - [Clientes de Torrents](#clientes-de-torrents)
-  - [Otimização](#)
-  - [USB inicializáveis](#)
-  - [Ferramentas de código aberto](#)
+  - [Otimização](#otimização)
+  - [USB inicializáveis](#usb-inicializáveis)
+  - [Ferramentas de código aberto](#ferramentas-de-código-aberto)
 - **Útil**
   - [Sites](#sites)
   - [Homelab](#homelab)
-
 
 </details></blockquote>
 
