@@ -80,6 +80,7 @@
 - ⭐ [VERT](https://vert.sh/) - O conversor de arquivos que você vai adorar.
 - ⭐ [cobalt](https://cobalt.tools/) - Um downloader de mídia que não te irrita. é amigável, eficiente e não tem anúncios, rastreadores, paywalls ou outras bobagens.
 - ⭐ [Jellykit](https://jellykit.site/) - 552 ferramentas gratuitas para editar fotos, compactar imagens, mesclar e assinar PDFs, limpar dados, formatar código e converter arquivos. Sem inscrição, sem instalação.
+- ⭐ [VirusTotal](https://www.virustotal.com/gui/home/upload) - Analise arquivos, domínios, IPs e URLs suspeitos para detectar malware e outras violações e compartilhe-os automaticamente com a comunidade de segurança.
 
 <h1 align="center">Mídia</h1>
 
