@@ -13,7 +13,7 @@
   - [Ferramentas de Download](#ferramentas-de-download)
   - [Ferramentas Criativas](#ferramentas-criativas)
   - [Ferramentas Web](#ferramentas-web)
-  - [Ferramentas de Análise & Segurança](#ferramentas-de-análise-segurança)
+  - [Ferramentas de Análise & Segurança](#ferramentas-de-análise--segurança)
 - **Mídia**
   - [Streaming](#streaming)
   - [Terminal (CLI)](#terminal-cli)
