@@ -16,6 +16,7 @@
 - **Mídia**
   - [Streaming](#streaming)
   - [Terminal (CLI)](#terminal-cli)
+  - [Conversão de Mídia](#conversão-de-mídia)
 - **Jogos**
   - [Promoções e Sorteios](#promoções-e-sorteios)
   - [Launchers](#launchers)
@@ -102,10 +103,14 @@
 - ⭐ [Spotify](https://open.spotify.com/) - O Spotify é um serviço de música digital que dá acesso a milhões de músicas, podcasts e audiolivros.
 - ⭐ [Spicetify](https://spicetify.app/) - Deixe o Spotify realmente à sua medida. Temas. Extensões. Aplicativos personalizados. O kit de ferramentas definitivo para personalizar o Spotify.
 
-### Terminal (CLI)
+## Terminal (CLI)
 
 - ⭐ [cliamp](https://www.cliamp.stream/) - Reprodutor de música para terminal inspirado no Winamp.
 - ⭐ [GoAnime](https://github.com/alvarorichard/GoAnime) - Assista anime direto do terminal.
+
+## Conversão de Mídia
+
+- ⭐ [HandBrake](https://handbrake.fr/) - O HandBrake é uma ferramenta de código aberto, desenvolvida por voluntários, para converter vídeos de praticamente qualquer formato para uma seleção de codecs modernos e amplamente compatíveis.
 
 <h1 align="center">Jogos</h1>
 
