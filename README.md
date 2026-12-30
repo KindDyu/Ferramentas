@@ -1,14 +1,14 @@
 <blockquote><details open>
-<summary>📋 <b>Ferramentas</b></summary>
+<summary>📋 <b>Índice</b></summary>
 
 - **Sistemas Operacionais**
   - [Pendrive Bootável](#pendrive-bootável)
   - [ISOs](#isos)
   - [Recuperação e manutenção](#recuperação-e-manutenção)
-- **Windows**
-  - [Debloat](#debloat) 
-- **Linux**
-  - [Compatibilidade](#compatibilidade)
+  - **Windows**
+    - [Debloat](#debloat) 
+  - **Linux**
+    - [Compatibilidade](#compatibilidade)
 - **Ferramentas**
   - [Ferramentas de Download](#ferramentas-de-download)
   - [Ferramentas Criativas](#ferramentas-criativas)
@@ -33,6 +33,7 @@
 ## Pendrive Bootável
 
 - ⭐ [Ventoy](https://www.ventoy.net/en/index.html) - Com o Ventoy, você não precisa formatar o disco repetidamente, basta arrastar e soltar os arquivos na unidade USB e inicializá-los diretamente.
+  -  📹 [TODO PCISTA PRECISA DE UM PENDRIVE MULTIBOOT COM VENTOY ↗](https://youtu.be/AJQJCy9lmXE) por **1155 do ET**.
 - [Rufus](https://rufus.ie/pt_BR/) (Windows) - Crie drives USB inicializáveis de forma fácil.
 
 ## ISOs
@@ -53,6 +54,7 @@
 > [!WARNING]
 > Não é recomendado usar debloaters a menos que você saiba o que está fazendo. Pesquise sempre primeiro, nunca apenas "Aplique tudo" aleatoriamente.
 
+- 📹 [SÓ CONSIGO USAR O WINDOWS 11 ASSIM! INSTALANDO E OTIMIZANDO O WINDOWS ↗](https://youtu.be/kQM-iv7TQz0) por **1155 do ET**.
 - ⭐ [Chris Titus Tech's Windows Utility](https://github.com/ChrisTitusTech/winutil) - Instalar programas, ajustes, correções e atualizações.
 - ⭐ [Win11Debloat](https://github.com/Raphire/Win11Debloat) - Um script simples e leve do PowerShell que permite remover aplicativos pré-instalados, desativar a telemetria, bem como realizar várias outras alterações para organizar e personalizar sua experiência no Windows. Win11Debloat funciona tanto para Windows 10 quanto para Windows 11.
 
